@@ -1,0 +1,148 @@
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Business Design Consultant</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet"/>
+
+<style>
+:root{
+--brand:#111111;
+--accent:#7A1E2C;
+--vivid:#4DA3FF;
+--bg:#F6F3F0;
+}
+
+body{
+margin:0;
+font-family:"Noto Sans JP", sans-serif;
+background:var(--bg);
+color:var(--brand);
+display:flex;
+align-items:center;
+justify-content:center;
+min-height:100vh;
+}
+
+.hero{
+max-width:1100px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+padding:40px;
+background:white;
+border-radius:20px;
+box-shadow:0 20px 60px rgba(0,0,0,.1);
+}
+
+.title{
+font-family:"Playfair Display",serif;
+font-size:48px;
+margin:0;
+}
+
+.subtitle{
+font-size:20px;
+margin:10px 0 20px;
+}
+
+.lead{
+font-size:18px;
+font-weight:600;
+margin-bottom:10px;
+}
+
+.desc{
+font-size:14px;
+color:#666;
+margin-bottom:20px;
+}
+
+.buttons{
+display:flex;
+gap:10px;
+}
+
+button{
+border:none;
+padding:12px 18px;
+border-radius:10px;
+font-weight:600;
+cursor:pointer;
+}
+
+.primary{
+background:var(--vivid);
+color:white;
+}
+
+.secondary{
+background:var(--accent);
+color:white;
+}
+
+.flow{
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+.node{
+padding:14px;
+border-radius:14px;
+background:#f8f8f8;
+border:1px solid #eee;
+}
+
+.node strong{
+display:block;
+font-size:14px;
+}
+
+.node span{
+font-size:12px;
+color:#666;
+}
+
+@media(max-width:900px){
+.hero{
+grid-template-columns:1fr;
+}
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div>
+<h1 class="title">設計コンサルタント</h1>
+<div class="subtitle">Business Design Consultant</div>
+
+<div class="lead">市場・戦略・PR・経営を構造から設計する</div>
+<div class="desc">ビジネスを「戦略・PR・経営」の一つの構造として再設計します</div>
+
+<div class="buttons">
+<button class="primary">Start Diagnosis</button>
+<button class="secondary">Consultation</button>
+</div>
+</div>
+
+<div class="flow">
+<div class="node"><strong>Market</strong><span>背景需要の把握</span></div>
+<div class="node"><strong>Trend</strong><span>市場変化の理解</span></div>
+<div class="node"><strong>Strength</strong><span>強み資源の整理</span></div>
+<div class="node"><strong>Purpose</strong><span>事業定義</span></div>
+<div class="node"><strong>Mission</strong><span>経営意思決定</span></div>
+</div>
+
+</section>
+
+</body>
+</html>
